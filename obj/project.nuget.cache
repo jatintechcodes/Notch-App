@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "2SyizcRUoTY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Jatin\\OneDrive\\Documents\\NEW PROJECT\\MyNotch.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jatin\\.nuget\\packages\\system.management\\10.0.0\\system.management.10.0.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
+  ],
+  "logs": []
+}
