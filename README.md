@@ -17,12 +17,6 @@ A small notch that sits at the top of your Windows screen and expands when you h
 - ⚙️ Shortcut to Windows Settings
 - ✨ Breathing white glow on hover
 
-## Preview
-
-<img src="assets/expanded.svg" alt="Illustration of the expanded notch" width="440">
-
-*Illustration of the layout, not a screenshot.*
-
 ## Run it
 
 You need Windows 10 (version 2004 or later) or Windows 11, and the [.NET 10 SDK](https://dotnet.microsoft.com/download).
